@@ -1,0 +1,7 @@
+Welcome to the Face-like wiki!
+<!-- index.html -->
+<meta name="application-name" content="FACE LIKE">
+<meta name="description" content="Appli de rencontre gratuite avec chat et matching instantané. Essayez 7 jours gratuitement !">
+<meta name="keywords" content="app rencontre, dating app, application célibataires, chat rencontre, match amoureux">
+<meta property="og:title" content="FACE LIKE - Trouvez l'amour en un swipe">
+<meta property="og:image" content="https://facelike.app/social-preview.jpg">
